@@ -1,0 +1,131 @@
+.admin-fondo {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #edeef1, #c9c9ca);
+  padding: 20px;
+  color: white;
+}
+
+.admin-tarjeta {
+  width: 1200px;
+  max-width: 100%;
+  background: rgba(138, 11, 11, 0.95); 
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+  border: 1px solid #080808;
+}
+
+
+.admin-titulo {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.admin-subtitulo {
+  margin-top: 6px;
+  color: #f0f3f7; 
+  font-size: 20px;
+}
+
+.admin-lista {
+  margin-top: 16px;
+  display: grid;
+  gap: 20px;
+}
+
+.admin-item {
+  padding: 14px;
+  border-radius: 12px;
+  background:rgb(17, 90, 2);
+  border: 1px solid black;
+}
+
+.admin-item p {
+  margin: 10px;
+  color: #f0f3f7;
+  font-size: 17px;
+}
+
+.admin-extras {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid black;
+}
+
+.admin-acciones {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-boton-sec {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(15, 15, 15);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.admin-boton-sec:hover {
+  background: #302f2f;
+}
+
+.admin-boton-sec2 {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(15, 15, 15);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  transition: .2s;
+  margin-top: 14px;
+}
+
+.admin-boton-sec2:hover {
+  background: #302f2f;
+}
+
+.admin-boton-peligro {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #b91c1c;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.admin-boton-peligro:hover {
+  background: #991b1b;
+}
+
+.admin-busqueda {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.admin-busqueda-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f0f3f7;
+}
+.admin-busqueda-input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #0f0104;
+  background: #f1eded;
+  color: rgb(14, 13, 13);
+  font-size: 16px;
+  outline: none;
+  transition: .2s;
+}
